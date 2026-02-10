@@ -1,5 +1,5 @@
 # Self-Healing-Cyber-Security
-# THREAT HUNTHING AI SYSTEM — AI-Assisted Threat Hunting Platform
+# THREAT HUNTING AI SYSTEM — AI-Assisted Threat Hunting Platform
 
 It is a hybrid cybersecurity threat-hunting system that combines
 machine learning anomaly detection with rule-based intelligence to detect
